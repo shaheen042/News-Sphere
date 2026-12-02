@@ -1,0 +1,317 @@
+export const CATEGORIES = [
+  { id: 'all', label: 'Home' },
+  { id: 'latest', label: 'The Latest' },
+  { id: 'trending', label: 'Trending' },
+  { id: 'world', label: 'India & World' },
+  { id: 'politics', label: 'Politics' },
+  { id: 'business', label: 'Business' },
+  { id: 'tech', label: 'Tech & Science' },
+  { id: 'opinion', label: 'Opinion' },
+  { id: 'reel', label: 'The Reel' },
+  { id: 'pulse', label: 'Pulse' },
+];
+
+export const MOCK_ARTICLES = [
+  {
+    id: 'art-1',
+    title: 'How Grid-Scale Battery Storage Is Quietly Reshaping Renewable Energy Economics',
+    summary:
+      'Falling lithium-iron-phosphate costs and faster permitting are turning solar-plus-storage into the cheapest source of evening peak power across major grids.',
+    category: 'tech',
+    categoryLabel: 'Tech & Science',
+    author: 'Ananya Deshmukh',
+    source_name: 'News Sphere Desk',
+    published_at: '2026-12-02T06:25:00Z',
+    timeAgo: '18m ago',
+    readTime: '5 min read',
+    is_featured: true,
+    image_url:
+      'https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=80',
+    image_caption:
+      'Utility-scale solar arrays paired with modular battery banks are replacing gas peaker plants. Photo: Unsplash',
+    content: [
+      'For over a decade, the central criticism of wind and solar power was simple: what happens when the sun sets or the wind drops? Until recently, the answer almost always involved firing up natural gas or coal turbines to bridge the evening demand spike.',
+      'That equation has shifted dramatically over the past eighteen months. Across Asia, Europe, and North America, utility-scale lithium-iron-phosphate (LFP) battery installations have crossed a critical cost threshold, allowing grid operators to store midday solar surplus and dispatch it during evening peak hours at prices lower than conventional fossil peaker plants.',
+      'Unlike earlier lithium-ion chemistries, LFP batteries avoid cobalt and nickel, rely on abundant raw materials, and tolerate thousands of charge-discharge cycles with minimal degradation. Modular containerized systems can now be deployed in months rather than the years required for transmission upgrades.',
+      {
+        type: 'quote',
+        text: '“We are no longer talking about batteries as backup insurance. They are becoming the primary stabilizer of modern electricity markets.”',
+      },
+      'Grid planners note that software forecasting plays an equally important role. Real-time weather telemetry combined with automated bidding algorithms lets storage operators respond to frequency fluctuations in milliseconds—far faster than spinning thermal turbines.',
+      'Challenges remain, particularly around multi-day winter lulls where seasonal storage technologies like green hydrogen or pumped hydro are still needed. Yet for daily 4-to-8-hour balancing, the economics are increasingly settled.',
+    ],
+  },
+  {
+    id: 'art-2',
+    title: 'Parliament Winter Session Opens With Heated Debate Over Digital Competition Rules',
+    summary:
+      'Lawmakers examine proposed ex-ante obligations for dominant digital platforms while startups warn against compliance burdens.',
+    category: 'politics',
+    categoryLabel: 'Politics',
+    author: 'Rohan Kulkarni',
+    source_name: 'Capital Bureau',
+    published_at: '2026-12-02T06:00:00Z',
+    timeAgo: '42m ago',
+    readTime: '4 min read',
+    image_url:
+      'https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=900&q=80',
+    image_caption: 'Lawmakers gathered for the opening week of the winter legislative session.',
+    content: [
+      'The winter parliamentary session opened with sharp exchanges over the draft Digital Competition Framework, a bill designed to curb anti-competitive self-preferencing by major technology gatekeepers before market distortion occurs.',
+      'Proponents argue that traditional antitrust investigations take years—by which time smaller domestic competitors have already been squeezed out of app ecosystems and digital advertising markets. Ex-ante rules, they contend, establish clear guardrails upfront.',
+      'However, industry associations representing mid-sized software firms cautioned that rigid quantitative thresholds could inadvertently ensnare fast-growing regional platforms and slow down product experimentation.',
+      'A bipartisan parliamentary standing committee is expected to submit revised threshold recommendations by the end of next week before the bill moves to a floor vote.',
+    ],
+  },
+  {
+    id: 'art-3',
+    title: 'Central Banks Signal Cautious Pause as Services Inflation Shows Signs of Cooling',
+    summary:
+      'Bond yields eased slightly after fresh labour and retail data pointed to steady rather than overheating consumer demand.',
+    category: 'business',
+    categoryLabel: 'Business',
+    author: 'Meera Nair',
+    source_name: 'Markets Desk',
+    published_at: '2026-12-02T05:35:00Z',
+    timeAgo: '1h ago',
+    readTime: '4 min read',
+    image_url:
+      'https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=900&q=80',
+    image_caption: 'Equity and sovereign bond desks reacted calmly to the latest inflation print.',
+    content: [
+      'Global bond markets steadied on Tuesday after newly released services-sector data showed price pressures moderating at a slightly faster pace than analysts had penciled in.',
+      'For much of the year, policymakers had warned that sticky wage growth in hospitality, logistics, and healthcare could force interest rates to stay restrictive well into next year. The latest figures suggest supply-chain normalization and higher workforce participation are beginning to ease those bottlenecks.',
+      'Economists still expect central banks to maintain a data-dependent stance rather than rush into aggressive rate cuts, noting that energy volatility and geopolitical shipping routes remain wildcards.',
+    ],
+  },
+  {
+    id: 'art-4',
+    title: 'Why Coastal Cities Are Turning to Sponge Parks Instead of Concrete Seawalls',
+    summary:
+      'Urban planners are restoring tidal wetlands and permeable boulevards to absorb extreme monsoon surges.',
+    category: 'world',
+    categoryLabel: 'India & World',
+    author: 'Siddharth Menon',
+    source_name: 'Urban Desk',
+    published_at: '2026-12-02T05:10:00Z',
+    timeAgo: '1h ago',
+    readTime: '6 min read',
+    image_url:
+      'https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=900&q=80',
+    image_caption: 'Permeable urban greenbelts can absorb millions of liters of stormwater during peak tides.',
+    content: [
+      'For generations, the standard engineering response to coastal flooding was to pour taller concrete walls. Yet as intense cloudbursts collide with high tides, hard barriers often trap rainwater inside city neighborhoods rather than keeping it out.',
+      'From Kochi to Rotterdam and Singapore, municipal engineers are now investing in "sponge" infrastructure: sunken plazas that double as retention basins, mangrove buffer zones, and porous asphalt avenues that channel runoff into underground aquifers.',
+      {
+        type: 'quote',
+        text: '“Water will always find the lowest point. Smart cities design space for it instead of fighting every drop with concrete.”',
+      },
+      'Early pilot districts show up to a 40% reduction in street-level waterlogging during peak monsoon downpours, while also lowering ambient urban heat by two degrees Celsius during dry summer months.',
+    ],
+  },
+  {
+    id: 'art-5',
+    title: 'Inside the Quiet Revival of Independent Print Zines and Neighbourhood Bookstores',
+    summary:
+      'Younger readers fatigued by algorithmic feeds are driving a surge in tactile, curated print publications.',
+    category: 'reel',
+    categoryLabel: 'The Reel',
+    author: 'Kavya Krishnan',
+    source_name: 'Culture Desk',
+    published_at: '2026-12-02T04:40:00Z',
+    timeAgo: '2h ago',
+    readTime: '5 min read',
+    image_url:
+      'https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=900&q=80',
+    image_caption: 'Independent bookshops report record weekend footfall for print zines and essay collections.',
+    content: [
+      'Step into almost any independent bookshop in Bengaluru, Mumbai, or Delhi on a Saturday afternoon and you will likely find a table overflowing with saddle-stitched zines, risograph art journals, and small-batch literary magazines.',
+      'Far from being a nostalgic fad, publishers say the resurgence is being led by readers in their twenties who spend their weekdays inside digital workspaces and crave finite, distraction-free reading on weekends.',
+      'Many of these micro-publications rely on reader subscriptions and community reading nights rather than programmatic advertising—echoing a broader desire for slower, intentional journalism and art.',
+    ],
+  },
+  // "The Latest" Sidebar Items
+  {
+    id: 'art-6',
+    title: 'ISRO Schedules Next-Generation Earth Observation Satellite Launch for Mid-December',
+    summary: 'The hyperspectral payload will map agricultural moisture, coastal erosion, and forest cover.',
+    category: 'tech',
+    categoryLabel: 'Tech & Science',
+    author: 'Vikramaditya Rao',
+    source_name: 'Science Wire',
+    published_at: '2026-12-02T06:30:00Z',
+    timeAgo: '12m ago',
+    readTime: '3 min read',
+    image_url:
+      'https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=900&q=80',
+    content: [
+      'Space agency engineers have completed thermal-vacuum testing on the upcoming Earth observation satellite, clearing it for integration with the launch vehicle ahead of its mid-December window.',
+      'Equipped with high-resolution hyperspectral sensors, the satellite will provide agricultural ministries and climate researchers with near-real-time data on soil salinity, crop health, and Himalayan glacial melt.',
+    ],
+  },
+  {
+    id: 'art-7',
+    title: 'Health Ministry Expands Tele-Mental Health Network to 120 Additional District Hospitals',
+    summary: 'Round-the-clock multilingual counseling services will be integrated with primary care clinics.',
+    category: 'pulse',
+    categoryLabel: 'Pulse',
+    author: 'Dr. Priya Raman',
+    source_name: 'Pulse Desk',
+    published_at: '2026-12-02T06:15:00Z',
+    timeAgo: '27m ago',
+    readTime: '3 min read',
+    image_url:
+      'https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=900&q=80',
+    content: [
+      'Public health officials announced an expansion of the national tele-mental health helpline, connecting 120 additional district hospitals with psychiatric specialists in regional medical colleges.',
+      'Since its launch, the program has logged over two million consultations, with rural callers accounting for nearly half of all sessions.',
+    ],
+  },
+  {
+    id: 'art-8',
+    title: 'Global Shipping Rates Ease as Red Sea Rerouting Schedules Stabilize',
+    summary: 'Container lines report improved port turnaround times despite longer cape voyages.',
+    category: 'business',
+    categoryLabel: 'Business',
+    author: 'Arjun Malhotra',
+    source_name: 'Trade Desk',
+    published_at: '2026-12-02T05:50:00Z',
+    timeAgo: '52m ago',
+    readTime: '3 min read',
+    image_url:
+      'https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?auto=format&fit=crop&w=900&q=80',
+    content: [
+      'Spot container freight rates between East Asia and Northern Europe dipped 6% this week as carriers adjusted fleet rotations and port congestion eased across major transshipment hubs.',
+    ],
+  },
+  {
+    id: 'art-9',
+    title: 'Supreme Court Seeks Uniform Guidelines for Municipal Tree-Felling Approvals',
+    summary: 'Bench emphasizes public disclosure of environmental impact assessments before infrastructure work.',
+    category: 'politics',
+    categoryLabel: 'Politics',
+    author: 'Nandini Sen',
+    source_name: 'Legal Correspondent',
+    published_at: '2026-12-02T05:20:00Z',
+    timeAgo: '1h ago',
+    readTime: '4 min read',
+    image_url:
+      'https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=900&q=80',
+    content: [
+      'A three-judge bench directed state urban development authorities to publish proposed tree-felling clearances online at least thirty days before work begins, enabling citizens and ecologists to review compensatory plantation plans.',
+    ],
+  },
+  {
+    id: 'art-10',
+    title: 'Regional Languages Drive 70% of New Digital News Subscriptions, Report Finds',
+    summary: 'Vernacular audio briefings and hyperlocal reporting outperform national general-interest feeds.',
+    category: 'world',
+    categoryLabel: 'India & World',
+    author: 'Tarun Chatterjee',
+    source_name: 'Media Watch',
+    published_at: '2026-12-02T04:55:00Z',
+    timeAgo: '2h ago',
+    readTime: '3 min read',
+    image_url:
+      'https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80',
+    content: [
+      'A new annual survey of digital news consumption shows readers in Tier-2 and Tier-3 cities are increasingly willing to pay for ad-free local journalism published in Tamil, Marathi, Bengali, and Malayalam.',
+    ],
+  },
+  // Opinion Section
+  {
+    id: 'art-11',
+    title: 'The Case for Slowing Down Our Public Infrastructure Debates',
+    summary: 'Speed in ribbon-cutting should never come at the expense of transparent ecological and fiscal scrutiny.',
+    category: 'opinion',
+    categoryLabel: 'Opinion',
+    author: 'Prof. Arvind Subramanian',
+    authorInitials: 'AS',
+    source_name: 'Opinion',
+    published_at: '2026-12-02T03:30:00Z',
+    timeAgo: '3h ago',
+    readTime: '6 min read',
+    image_url:
+      'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=80',
+    content: [
+      'Every major infrastructure project carries two timelines: the political timeline of announcements and inaugurations, and the engineering timeline of geological surveys, drainage modeling, and maintenance budgets.',
+      'When the former overrides the latter, taxpayers end up paying twice—first for hasty construction, and second for repeated repairs after the first severe monsoon.',
+      {
+        type: 'quote',
+        text: '“Democratic scrutiny is not a delay tactic; it is quality control for public money.”',
+      },
+      'Restoring independent peer review before mega-projects break ground is one of the highest-return governance reforms available today.',
+    ],
+  },
+  {
+    id: 'art-12',
+    title: 'Why Open-Source AI Models Matter for Public-Interest Journalism',
+    summary: 'Newsrooms need transparent, auditable tools for document analysis rather than opaque black boxes.',
+    category: 'opinion',
+    categoryLabel: 'Opinion',
+    author: 'Shruti Varma',
+    authorInitials: 'SV',
+    source_name: 'Opinion',
+    published_at: '2026-12-02T02:45:00Z',
+    timeAgo: '4h ago',
+    readTime: '5 min read',
+    image_url:
+      'https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80',
+    content: [
+      'Investigative reporters routinely sift through tens of thousands of municipal PDFs, tender filings, and parliamentary transcripts. Local, open-weight language models allow newsrooms to index and cross-reference sensitive documents without uploading confidential sources to third-party clouds.',
+    ],
+  },
+  {
+    id: 'art-13',
+    title: 'Cities Need Better Buses Before They Need More Flyovers',
+    summary: 'Dedicated bus lanes move ten times more commuters per square meter of road than private cars.',
+    category: 'opinion',
+    categoryLabel: 'Opinion',
+    author: 'Devika Iyer',
+    authorInitials: 'DI',
+    source_name: 'Opinion',
+    published_at: '2026-12-02T01:50:00Z',
+    timeAgo: '5h ago',
+    readTime: '4 min read',
+    image_url:
+      'https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=900&q=80',
+    content: [
+      'Every new flyover promises to eliminate traffic congestion, yet within eighteen months induced demand fills the extra lanes. Reliable, air-conditioned electric buses with signal priority remain the fastest way to transform urban mobility.',
+    ],
+  },
+  // Additional Reel & Pulse
+  {
+    id: 'art-14',
+    title: 'Restored 1970s Parallel Cinema Classics Draw Packed Houses at Film Festival',
+    summary: '4K archival restorations introduce a new generation of viewers to landmark regional filmmakers.',
+    category: 'reel',
+    categoryLabel: 'The Reel',
+    author: 'Zoya Akhtar-Sen',
+    source_name: 'The Reel',
+    published_at: '2026-12-01T20:00:00Z',
+    timeAgo: '6h ago',
+    readTime: '4 min read',
+    image_url:
+      'https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=80',
+    content: [
+      'Film preservationists unveiled four newly restored prints from the 1970s parallel cinema movement, drawing standing ovations and lively post-screening discussions with surviving crew members.',
+    ],
+  },
+  {
+    id: 'art-15',
+    title: 'Antimicrobial Resistance: Why Over-the-Counter Antibiotic Sales Need Tighter Audits',
+    summary: 'Pharmacists and public health experts call for digital prescription tracking in smaller towns.',
+    category: 'pulse',
+    categoryLabel: 'Pulse',
+    author: 'Dr.Sameer Bhatia',
+    source_name: 'Pulse',
+    published_at: '2026-12-01T18:30:00Z',
+    timeAgo: '7h ago',
+    readTime: '5 min read',
+    image_url:
+      'https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?auto=format&fit=crop&w=900&q=80',
+    content: [
+      'Clinicians warn that routine dispensing of broad-spectrum antibiotics for viral fevers is accelerating drug-resistant infections in community hospitals, underscoring the urgency of stricter pharmacy audits.',
+    ],
+  },
+];
