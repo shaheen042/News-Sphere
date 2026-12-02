@@ -15,6 +15,8 @@ import ArticleReader from './components/ArticleReader';
 import { CATEGORIES, MOCK_ARTICLES } from './data/mockArticles';
 import { getArticleImage, shuffleArray } from './utils/articleHelpers';
 
+const API_BASE = (import.meta.env.VITE_API_URL || '').replace(/\/$/, '');
+
 function HomeDashboard({ articles, onOpenArticle, onSelectCategory }) {
   // Shuffle on mount/refresh so the Hero and Top Stories rotate cleanly without duplicates
   const rotatedPool = useMemo(() => {
@@ -188,8 +190,8 @@ function FilteredListPage({ articles, mode, onOpenArticle, onBackHome }) {
     let active = true;
     const apiUrl =
       mode === 'search' && query
-        ? `/api/articles?q=${encodeURIComponent(query)}&limit=100`
-        : `/api/articles?category=${encodeURIComponent(activeCat)}&limit=100`;
+        ? `${API_BASE}/api/articles?q=${encodeURIComponent(query)}&limit=100`
+        : `${API_BASE}/api/articles?category=${encodeURIComponent(activeCat)}&limit=100`;
 
     fetch(apiUrl)
       .then((res) => (res.ok ? res.json() : null))
@@ -342,7 +344,7 @@ function ArticlePage({ articles, onOpenArticle, onBack }) {
     if (!id || String(id).startsWith('art-')) return;
 
     let active = true;
-    fetch(`/api/articles/${id}`)
+    fetch(`${API_BASE}/api/articles/${id}`)
       .then((res) => (res.ok ? res.json() : null))
       .then((data) => {
         if (active && data?.article) {
@@ -390,7 +392,7 @@ export default function App() {
 
   useEffect(() => {
     let active = true;
-    fetch('/api/articles?limit=100')
+    fetch(`${API_BASE}/api/articles?limit=100`)
       .then((res) => (res.ok ? res.json() : null))
       .then((data) => {
         if (active && data?.articles?.length > 0) {
