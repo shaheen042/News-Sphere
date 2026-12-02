@@ -70,6 +70,17 @@ router.get('/', async (req, res) => {
   }
 
   try {
+    // On serverless (Vercel), refresh real-time feeds if >10 mins since last sync
+    if (process.env.VERCEL) {
+      const staleMs = 10 * 60 * 1000;
+      const last = memoryStore.lastIngestedAt
+        ? new Date(memoryStore.lastIngestedAt).getTime()
+        : 0;
+      if (Date.now() - last > staleMs) {
+        await runIngestion();
+      }
+    }
+
     let rows = [];
 
     if (isSupabaseConfigured()) {

@@ -15,7 +15,7 @@ const app = express();
 const PORT = Number(process.env.PORT) || 5001;
 const CLIENT_ORIGIN = process.env.CLIENT_ORIGIN || 'http://localhost:5000';
 
-app.use(cors({ origin: CLIENT_ORIGIN }));
+app.use(cors({ origin: CLIENT_ORIGIN.split(',').map((o) => o.trim()) }));
 app.use(express.json());
 
 app.get('/api/health', (_req, res) => {
@@ -29,7 +29,11 @@ app.get('/api/health', (_req, res) => {
 
 app.use('/api/articles', articlesRouter);
 
-app.listen(PORT, () => {
-  console.log(`News Sphere API running at http://localhost:${PORT}`);
-  startIngestionCron();
-});
+if (!process.env.VERCEL) {
+  app.listen(PORT, () => {
+    console.log(`News Sphere API running at http://localhost:${PORT}`);
+    startIngestionCron();
+  });
+}
+
+export default app;
